@@ -1,0 +1,43 @@
+﻿@model Poultry.Chicken
+
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Chicken</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Breed)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Breed)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.AgeInWeeks)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.AgeInWeeks)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.IsHealthy)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.IsHealthy)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
